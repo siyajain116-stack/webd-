@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Images</title>
+</head>
+
+<body>
+  <img width="250" src="image_2.jpg" alt=" Sea image"> <!-- height can also be used -->
+  <table>
+    <caption>Data</caption>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Gender</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Siya</td>
+        <td>19</td>
+        <td>Female</td>
+      </tr>
+      <tr>
+        <td>Nonu</td>
+        <td>17</td>
+        <td>Female</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="3">Total Students: 2</td>
+      </tr>
+    </tfoot>
+  </table>
+  <ul type="square">
+    <li>Dishu</li>
+    <li>Siya</li>
+    <li>Nonu</li>
+  </ul>
+  <ol type="I">
+    <li>Wake</li>
+    <li>Brush </li>
+    <li>College </li>
+  </ol>
+  <dl>
+    <dt>HTML</dt>
+    <dd>Used to structure a webpage</dd>
+    <dt>CSS</dt>
+    <dd>Used to style a webpage</dd>
+  </dl>
+  <!--Nested lists-->
+  <ul>
+    <li>Fruits
+      <ul>
+        <li>apple</li>
+        <li>mango</li>
+      </ul>
+    </li>
+    <li>Vegetables
+      <ul>
+        <li>cabbage</li>
+        <li>potato</li>
+      </ul>
+    </li>
+  </ul>
+  <!-- Forms-->
+  <form>
+    <div>
+      <input type="text" id="username" placeholder="Enter your username ">
+      <label for="username"> Username </label>
+    </div>
+    <div>
+      <input type="radio" id="male" name="gender" value="male">
+    <label for="male"> Male</label>
+     <input type="radio" id="female" name="gender" value="female">
+    <label for="female"> Female</label>
+    </div>
+    <div>
+    <br>
+    <label for="comment"> Comment </label> <br>
+    <textarea id="comment" placeholder="Enter your commment here " rows="4" cols="30" >  <!-- generally textbox is initially kept empty but if you want to start it you can enter your words here --> </textarea>
+    </div>
+    <div>
+      <br>
+      <label> Select your favorite fruit</label>
+      <select name=" Fruits ">
+        <option value=" Apple ">Apple</option>
+        <option value=" Mango ">Mango</option>
+        <option value=" Cherry ">Cherry</option>
+      </select>
+    </div>
+   
+  </form>
+</body>
+</html>
